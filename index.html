@@ -1583,7 +1583,8 @@ function initBgm(){
  const slider=document.getElementById('bgmVolume');if(slider)slider.value=Math.round(bgmAudio.volume*100);
  const label=document.getElementById('bgmVolumeLabel');if(label)label.textContent=Math.round(bgmAudio.volume*100)+'%';
  const resume=()=>{if(bgmEnabled&&bgmAudio&&!endingBgmActive&&!bgmSuspended)bgmAudio.play().catch(()=>{})};
- document.addEventListener('pointerdown',resume);document.addEventListener('keydown',resume);
+ document.addEventListener('pointerdown',resume);document.addEventListener('keydown',resume);document.addEventListener('click',resume);document.addEventListener('touchend',resume);
+ bgmAudio.addEventListener('canplay',()=>{if(bgmEnabled&&!endingBgmActive&&!bgmSuspended)bgmAudio.play().catch(()=>{})});
 }
 function startBgm(){bgmSuspended=false;if(!currentTrack)return;initBgm();if(bgmEnabled&&bgmAudio)bgmAudio.play().catch(()=>{})}
 function stopBgm(){bgmSuspended=true;if(bgmAudio){bgmAudio.pause();bgmAudio.currentTime=0}}
@@ -1612,7 +1613,7 @@ function syncBgmBtn(){
   bgmAudio.addEventListener('play',syncBgmBtn);
   bgmAudio.addEventListener('pause',syncBgmBtn);
  }
- const on=!!(bgmAudio&&!bgmAudio.paused);
+ const on=!!(bgmEnabled&&currentTrack&&!bgmSuspended);
  if(spk){
   spk.classList.toggle('off',!on);
   spk.setAttribute('aria-pressed',on?'true':'false');
