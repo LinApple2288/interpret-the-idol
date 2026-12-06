@@ -82,8 +82,7 @@ The Chinese University of Hong Kong, Shenzhen
 python3 -m http.server 8123
 ```
 
-4. 浏览器打开 `http://localhost:8123/index.html`。
-5. 推荐使用 Chrome 或 Edge，并允许麦克风权限。
+4. 推荐使用 Chrome 或 Edge，并允许麦克风权限。
 
 ### 4.2 首页与设置
 
@@ -258,8 +257,7 @@ The story follows Ilya, a rising Chinese singer, during his first entry into the
 python3 -m http.server 8123
 ```
 
-4. Visit `http://localhost:8123/index.html`.
-5. Chrome or Edge is recommended; allow microphone access when prompted.
+4. Chrome or Edge is recommended; allow microphone access when prompted.
 
 ### 4.2 Home and Settings
 
