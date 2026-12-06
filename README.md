@@ -20,7 +20,7 @@ The Chinese University of Hong Kong, Shenzhen
 
 版本 / Version：`V2.3 最终交付版`  
 更新日期 / Last updated：2026-12-06  
-主文件 / Main file：`1206INTERPRET_THE_IDOL_V2.3_最终交付版.html`
+主文件 / Main file：`index.html`（同时作为 GitHub Pages 入口 / also the GitHub Pages entry）
 
 ---
 
@@ -74,15 +74,16 @@ The Chinese University of Hong Kong, Shenzhen
 
 ### 4.1 启动
 
-1. 保持 `1206INTERPRET_THE_IDOL_V2.3_最终交付版.html` 与 `assets/` 文件夹在同一目录。
-2. 建议通过本地静态服务器打开，而不是直接双击 `file://` 文件，例如：
+1. 在线访问：`https://linapple2288.github.io/interpret-the-idol/`（GitHub Pages，随 `main` 分支更新）。
+2. 本地运行时，保持 `index.html` 与 `assets/` 文件夹在同一目录。
+3. 建议通过本地静态服务器打开，而不是直接双击 `file://` 文件，例如：
 
 ```bash
 python3 -m http.server 8123
 ```
 
-1. 浏览器打开 `http://localhost:8123/1206INTERPRET_THE_IDOL_V2.3_最终交付版.html`。
-2. 推荐使用 Chrome 或 Edge，并允许麦克风权限。
+4. 浏览器打开 `http://localhost:8123/index.html`。
+5. 推荐使用 Chrome 或 Edge，并允许麦克风权限。
 
 ### 4.2 首页与设置
 
@@ -176,8 +177,8 @@ python3 -m http.server 8123
 ## 8. 文件结构与运行要求
 
 ```text
-261205爱豆口译游戏/
-├── 1206INTERPRET_THE_IDOL_V2.3_最终交付版.html
+261206爱豆口译游戏/
+├── index.html
 ├── README.md
 ├── assets/
 │   ├── audio/                # 关卡原始录音
@@ -190,6 +191,8 @@ python3 -m http.server 8123
 ```
 
 运行时必须保持 HTML 与 `assets/` 文件夹一起存放，否则图片、录音、背景音乐和视频可能无法加载。
+
+根目录的 `index.html` 同时是 GitHub Pages 入口：Pages 直接托管整个仓库，资源均以 `assets/` 相对路径引用，因此不需要额外构建步骤，推送到 `main` 后会自动更新线上版本。
 
 关卡页的分数趋势与六维雷达图数据存放在浏览器 `localStorage`（键 `itg_task_history`，最多保留 60 条），不会上传到任何服务器；清除浏览器数据或点击章节选择页的「↻ Reset」会一并清空。
 
@@ -247,15 +250,16 @@ The story follows Ilya, a rising Chinese singer, during his first entry into the
 
 ### 4.1 Launch
 
-1. Keep `1206INTERPRET_THE_IDOL_V2.3_最终交付版.html` and the `assets/` folder in the same directory.
-2. Open the game through a local static server rather than directly via `file://`, for example:
+1. Play online: `https://linapple2288.github.io/interpret-the-idol/` (GitHub Pages, updated with the `main` branch).
+2. For local runs, keep `index.html` and the `assets/` folder in the same directory.
+3. Open the game through a local static server rather than directly via `file://`, for example:
 
 ```bash
 python3 -m http.server 8123
 ```
 
-1. Visit `http://localhost:8123/1206INTERPRET_THE_IDOL_V2.3_最终交付版.html`.
-2. Chrome or Edge is recommended; allow microphone access when prompted.
+4. Visit `http://localhost:8123/index.html`.
+5. Chrome or Edge is recommended; allow microphone access when prompted.
 
 ### 4.2 Home and Settings
 
@@ -349,8 +353,8 @@ python3 -m http.server 8123
 ## 8. File Structure and Requirements
 
 ```text
-261205爱豆口译游戏/
-├── 1206INTERPRET_THE_IDOL_V2.3_最终交付版.html
+261206爱豆口译游戏/
+├── index.html
 ├── README.md
 ├── assets/
 │   ├── audio/                # Source recordings for levels
@@ -363,6 +367,8 @@ python3 -m http.server 8123
 ```
 
 Keep the HTML file together with the `assets/` folder at runtime; otherwise images, recordings, BGM and video may fail to load.
+
+`index.html` in the repository root is also the GitHub Pages entry: Pages serves the whole repository as-is, all assets are referenced through relative `assets/` paths, and any push to `main` updates the live site without a build step.
 
 Score-trend and radar data on chapter select is stored in the browser’s `localStorage` (key `itg_task_history`, up to 60 entries) and is never uploaded; clearing browser data or clicking “↻ Reset” on chapter select removes it.
 
