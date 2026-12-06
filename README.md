@@ -1,3 +1,19 @@
+<div align="center">
+
+**2026 AI Vibe Coding 大赛**  
+主办单位｜香港中文大学（深圳）人文社科学院跨文化交流学科部
+
+**2026 AI Vibe Coding Competition**  
+Presented by the Division of Intercultural Communication  
+School of Humanities and Social Science  
+The Chinese University of Hong Kong, Shenzhen
+
+团队成员 / Team Members｜林清琰（MASI）、刘诗雨（MASI）
+
+</div>
+
+---
+
 # INTERPRET THE IDOL · 译梦同行
 
 **中英双语项目说明 / Bilingual Project README**
@@ -19,15 +35,6 @@
 ---
 
 <a id="zh-version"></a>
-
-<div align="center">
-
-**2026 AI Vibe Coding 大赛**  
-主办单位｜香港中文大学（深圳）人文社科学院跨文化交流学科部
-
-团队成员｜林清琰（MASI）、刘诗雨（MASI）
-
-</div>
 
 ---
 
@@ -201,17 +208,6 @@ python3 -m http.server 8123
 ---
 
 <a id="en-version"></a>
-
-<div align="center">
-
-**2026 AI Vibe Coding Competition**  
-Presented by the Division of Intercultural Communication  
-School of Humanities and Social Science  
-The Chinese University of Hong Kong, Shenzhen
-
-Team Members｜林清琰（MASI）、刘诗雨（MASI）
-
-</div>
 
 ---
 
