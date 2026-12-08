@@ -653,7 +653,7 @@ textarea{width:100%;min-height:120px;padding:14px;border:1px solid #cfc6b6;backg
  <div class="level-bg"></div>
  <header class="ui-topbar">
   <div class="ui-brand"><div class="ui-logo">IT</div><div><b>INTERPRET THE IDOL</b><small>The Future Star Needs Your Voice</small></div></div>
-  <div class="ui-tools"><button class="ui-pill" onclick="showToast('口译原文仅通过录音呈现，不会显示在界面上。')">✦ <span id="unlockCount">1</span>/5 chapters</button><button class="ui-link" onclick="goLevels(false)">Chapters</button><button class="ui-link" onclick="resetProgress()">↻ Reset</button></div>
+  <div class="ui-tools"><button class="ui-pill" onclick="showToast('口译原文仅通过录音呈现，不会显示在界面上。')">✦ <span id="unlockCount">1</span>/5 chapters</button><button class="ui-link" onclick="goLevels(false)">Chapters</button><button class="ui-link" onclick="setApiKey()" style="white-space:nowrap">⚙ API</button><button class="ui-link" onclick="resetProgress()">↻ Reset</button></div>
  </header>
  <button class="pill-back" onclick="goStart()">← 返回首页</button>
  <div class="map-wrap">
@@ -1549,7 +1549,7 @@ const AUDIO_BASES={},AUDIO_CACHE={};
 
 const DEEPSEEK_API_KEY='sk-422810c89be64190ab88b7f3539c2d72';
 const DEEPSEEK_MODEL='deepseek-chat';
-function getApiKey(){try{return (DEEPSEEK_API_KEY||localStorage.getItem('itg_deepseek_key')||'').trim()}catch(e){return DEEPSEEK_API_KEY}}
+function getApiKey(){try{return (localStorage.getItem('itg_deepseek_key')||DEEPSEEK_API_KEY||'').trim()}catch(e){return DEEPSEEK_API_KEY}}
 function setApiKey(){document.getElementById('apiKeyInput').value=getApiKey();document.getElementById('apiModal').classList.add('open')}
 function closeApiModal(){document.getElementById('apiModal').classList.remove('open')}
 function saveApiKey(){const k=document.getElementById('apiKeyInput').value.trim();try{localStorage.setItem('itg_deepseek_key',k);closeApiModal();showToast(k?'DeepSeek Key 已保存':'已清空 DeepSeek Key')}catch(e){showToast('浏览器禁止存储，请修改 HTML 中的 DEEPSEEK_API_KEY')}}
